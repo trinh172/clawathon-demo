@@ -1,0 +1,9 @@
+# Ignore local Python virtual environments and secrets
+greennode-agentbase-skills-main/.venv/
+greennode-agentbase-skills-main/.greennode.json
+greennode-agentbase-skills-main/.env
+
+# Ignore Python cache
+__pycache__/
+*.py[cod]
+.DS_Store
